@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="2940" viewBox="0 0 1780 2940" role="img" aria-labelledby="title desc">
+<title id="title">Northstar retail media service whiteboard</title><desc id="desc">Three sections explain the architecture, a campaign journey, key terms and current implementation limits.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#243047" stroke-width="1.5"/></marker></defs>
+<rect width="1780" height="2940" fill="#fffdf7"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="38">
+<tspan x="40" y="58.0">NORTHSTAR / how our retail media demo works</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="42" y="100.0">A retailer helps shoppers find products — and gives brands sponsored space.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="26">
+<tspan x="42" y="151.0">01   THE SYSTEM MAP</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="45" y="184.0">Blue = interfaces / APIs     Green = data &amp; search     Yellow = background work     Pink = boundaries</tspan>
+</text>
+<rect x="40" y="220" width="360" height="170" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="260.0">CAMPAIGN CONSOLE</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="295.0">Brand / retail staff</tspan>
+<tspan x="60" y="319.7">Pick a product, write an ad,</tspan>
+<tspan x="60" y="344.4">choose targeting and launch.</tspan>
+</text>
+<rect x="40" y="475" width="360" height="170" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="515.0">SHOPPER STOREFRONT</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="550.0">Search, browse, read guides,</tspan>
+<tspan x="60" y="574.7">view sponsored ads, add to cart</tspan>
+<tspan x="60" y="599.4">and place a demo order.</tspan>
+</text>
+<rect x="40" y="765" width="360" height="155" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="805.0">SEARCH STUDIO</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="840.0">Inspect shopping activity.</tspan>
+<tspan x="60" y="864.7">Change relevance, pin products</tspan>
+<tspan x="60" y="889.4">and manage search rules.</tspan>
+</text>
+<rect x="535" y="220" width="440" height="210" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="555" y="260.0">CAMPAIGN API   :4001</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="555" y="295.0">The management desk.</tspan>
+<tspan x="555" y="319.7">Validates and saves campaigns.</tspan>
+<tspan x="555" y="344.4">Also handles catalog, shopping</tspan>
+<tspan x="555" y="369.1">search, checkout and studio APIs.</tspan>
+</text>
+<rect x="535" y="510" width="440" height="180" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="555" y="550.0">AD DELIVERY API   :4002</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="555" y="585.0">The ad selector.</tspan>
+<tspan x="555" y="609.7">Find matching campaigns, check</tspan>
+<tspan x="555" y="634.4">the frequency cap, return one ad.</tspan>
+<tspan x="555" y="659.1">No eligible ad? Leave the slot empty.</tspan>
+</text>
+<rect x="1120" y="220" width="450" height="200" rx="14" fill="#dcfce7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="1140" y="260.0">MONGODB</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="1140" y="295.0">The main record store.</tspan>
+<tspan x="1140" y="319.7">Products, campaigns, shop events,</tspan>
+<tspan x="1140" y="344.4">demo orders and daily ad counts.</tspan>
+</text>
+<rect x="1120" y="510" width="450" height="180" rx="14" fill="#dcfce7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="1140" y="550.0">ALGOLIA</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="1140" y="585.0">The searchable directory.</tspan>
+<tspan x="1140" y="609.7">Separate indices for products,</tspan>
+<tspan x="1140" y="634.4">campaigns, guides and suggestions.</tspan>
+</text>
+<rect x="535" y="790" width="440" height="165" rx="14" fill="#fef3c7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="555" y="830.0">REDIS + BULLMQ</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="555" y="865.0">Redis: fast per-browser daily caps.</tspan>
+<tspan x="555" y="889.7">BullMQ: queue impression/click jobs.</tspan>
+<tspan x="555" y="914.4">The ad response waits for enqueue;</tspan>
+<tspan x="555" y="939.1">report updates happen later.</tspan>
+</text>
+<rect x="1120" y="790" width="450" height="165" rx="14" fill="#fef3c7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="1140" y="830.0">BACKGROUND WORKER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="1140" y="865.0">Consumes queued ad events.</tspan>
+<tspan x="1140" y="889.7">Adds daily campaign counts in Mongo.</tspan>
+<tspan x="1140" y="914.4">Also receives RabbitMQ events;</tspan>
+<tspan x="1140" y="939.1">that consumer currently logs them.</tspan>
+</text>
+<polyline points="410,290 525,290" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="414" y="272.0">create / status</tspan>
+</text>
+<polyline points="985,275 1110,275" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="990" y="257.0">save records</tspan>
+</text>
+<polyline points="410,555 525,555" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="412" y="537.0">request an ad</tspan>
+</text>
+<polyline points="985,590 1110,590" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="985" y="567.0">find candidates</tspan>
+</text>
+<polyline points="755,700 755,780" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="770" y="747.0">cap + enqueue</tspan>
+</text>
+<polyline points="985,865 1110,865" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="990" y="847.0">process jobs</tspan>
+</text>
+<polyline points="1585,870 1640,870 1640,320 1580,320" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="1650" y="577.0">daily</tspan>
+<tspan x="1650" y="599.1">counts</tspan>
+</text>
+<polyline points="975,395 1030,395 1030,490 1210,490 1210,500" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="1050" y="467.0">index campaign copy</tspan>
+</text>
+<polyline points="410,800 475,800 475,410 525,410" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="420" y="757.0">studio APIs</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="20">
+<tspan x="45" y="985.0">Other paths, kept off the arrows so the map stays readable:</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="45" y="1019.0">• Storefront → campaign API → Algolia: shopping search; → MongoDB: events and demo orders.</tspan>
+<tspan x="45" y="1043.7">• Campaign API → RabbitMQ → worker: campaign created / status changed announcements.</tspan>
+<tspan x="45" y="1068.4">• Campaign API → optional Anthropic API: ad copy suggestions, reviewed by a person.</tspan>
+<tspan x="45" y="1093.1">• Search studio → campaign API → Algolia: real relevance settings and merchandising rules.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="28">
+<tspan x="42" y="1198.0">02   ONE CAMPAIGN, FROM IDEA TO SHOPPER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="43" y="1239.0">Example: a brand wants to promote headphones. Follow the numbers.</tspan>
+</text>
+<rect x="40" y="1280" width="465" height="180" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="1320.0">1. PICK A PRODUCT</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="1355.0">The catalog is a pool of products.</tspan>
+<tspan x="60" y="1379.7">Importing 10,000 products does not</tspan>
+<tspan x="60" y="1404.4">create 10,000 advertising campaigns.</tspan>
+</text>
+<rect x="580" y="1280" width="465" height="180" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="600" y="1320.0">2. BUILD + ACTIVATE</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="600" y="1355.0">Choose creative, categories, placements</tspan>
+<tspan x="600" y="1379.7">and a per-browser frequency limit.</tspan>
+<tspan x="600" y="1404.4">Shared validation checks the input.</tspan>
+</text>
+<rect x="1120" y="1280" width="465" height="180" rx="14" fill="#dcfce7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="1140" y="1320.0">3. SAVE + INDEX</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="1140" y="1355.0">MongoDB stores the campaign.</tspan>
+<tspan x="1140" y="1379.7">The API writes a searchable copy</tspan>
+<tspan x="1140" y="1404.4">to Algolia for ad selection.</tspan>
+</text>
+<polyline points="515,1370 570,1370" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1055,1370 1110,1370" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1350,1470 1350,1530" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="1120" y="1540" width="465" height="205" rx="14" fill="#dbeafe" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="1140" y="1580.0">4. A SHOPPER VISITS</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="1140" y="1615.0">Send category, placement, optional</tspan>
+<tspan x="1140" y="1639.7">search text and an anonymous token.</tspan>
+<tspan x="1140" y="1664.4">Fetch up to 5 matching active campaigns.</tspan>
+<tspan x="1140" y="1689.1">Try them in Algolia relevance order;</tspan>
+<tspan x="1140" y="1713.8">select the first under its daily cap.</tspan>
+</text>
+<rect x="580" y="1540" width="465" height="205" rx="14" fill="#fef3c7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="600" y="1580.0">5. DELIVER + RECORD</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="600" y="1615.0">Return the sponsored creative.</tspan>
+<tspan x="600" y="1639.7">An impression job is queued before</tspan>
+<tspan x="600" y="1664.4">the response. Clicking sends another job.</tspan>
+<tspan x="600" y="1689.1">Worker updates daily campaign totals.</tspan>
+</text>
+<rect x="40" y="1540" width="465" height="205" rx="14" fill="#dcfce7" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="1580.0">6. LEARN + IMPROVE</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="1615.0">Search studio measures shopping search.</tspan>
+<tspan x="60" y="1639.7">Campaign counts track ad deliveries/clicks.</tspan>
+<tspan x="60" y="1664.4">Search-associated purchases are not yet</tspan>
+<tspan x="60" y="1689.1">attributed to advertising campaigns.</tspan>
+</text>
+<polyline points="1110,1640 1055,1640" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="570,1640 515,1640" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="20">
+<tspan x="45" y="1805.0">Small but important: “served” means the API returned an ad. It does not prove someone saw it.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="45" y="1841.0">Campaign activation depends on successful index synchronization; writes/events are not one transaction.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="28">
+<tspan x="42" y="1948.0">03   THE WORDS, IN PLAIN ENGLISH</tspan>
+</text>
+<rect x="40" y="1980" width="745" height="235" rx="14" fill="#f1f5f9" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="2020.0">CAMPAIGN / CREATIVE / PLACEMENT</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="2055.0">Campaign = the plan for promoting a product.</tspan>
+<tspan x="60" y="2079.7">Creative = the image, headline, text and destination.</tspan>
+<tspan x="60" y="2104.4">Placement = the advertising space: search, category or PDP.</tspan>
+<tspan x="60" y="2129.1">PDP = product detail page.</tspan>
+<tspan x="60" y="2153.8">Targeting = which shopping context the ad should match.</tspan>
+</text>
+<rect x="840" y="1980" width="745" height="235" rx="14" fill="#f1f5f9" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="860" y="2020.0">INDEX / RELEVANCE / MERCHANDISING</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="860" y="2055.0">Index = a searchable copy of selected records.</tspan>
+<tspan x="860" y="2079.7">Relevance = how well a record matches the search.</tspan>
+<tspan x="860" y="2104.4">Facets = groups used to filter, such as brand or category.</tspan>
+<tspan x="860" y="2129.1">Merchandising = staff deliberately promote/filter results.</tspan>
+<tspan x="860" y="2153.8">A promoted search result is not automatically a paid ad.</tspan>
+</text>
+<rect x="40" y="2265" width="745" height="230" rx="14" fill="#f1f5f9" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="2305.0">EVENT / QUEUE / WORKER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="2340.0">Event = a record that something happened.</tspan>
+<tspan x="60" y="2364.7">Queue = a work tray holding jobs for later processing.</tspan>
+<tspan x="60" y="2389.4">Worker = the process that handles those jobs.</tspan>
+<tspan x="60" y="2414.1">Frequency cap = a daily limit per campaign/browser token.</tspan>
+<tspan x="60" y="2438.8">Retries help reliability; ad counts still need deduplication.</tspan>
+</text>
+<rect x="840" y="2265" width="745" height="230" rx="14" fill="#f1f5f9" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="860" y="2305.0">METRICS / ATTRIBUTION</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="860" y="2340.0">Impression here = ad served; click = link interaction.</tspan>
+<tspan x="860" y="2364.7">CTR = clicks ÷ impressions.</tspan>
+<tspan x="860" y="2389.4">Attribution = linking a purchase to an earlier ad.</tspan>
+<tspan x="860" y="2414.1">ROAS = attributed sales ÷ advertising spend.</tspan>
+<tspan x="860" y="2438.8">Ad purchase attribution and spend are not implemented.</tspan>
+</text>
+<rect x="40" y="2550" width="1545" height="230" rx="14" fill="#fce7f3" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="60" y="2590.0">WHAT IS STILL A DEMO FOUNDATION?</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="60" y="2625.0">• Budget and schedule fields are saved, but do not yet constrain ad selection. No bidding auction or billing.</tspan>
+<tspan x="60" y="2649.7">• Checkout creates a demo order: no payment, stock reservation or fulfillment. Catalog data is historical.</tspan>
+<tspan x="60" y="2674.4">• Advanced Algolia AI features need account activation/configuration; request flags alone do not train models.</tspan>
+<tspan x="60" y="2699.1">• Google Ad Manager is a proposed integration, not connected. Production login / access controls are still needed.</tspan>
+<tspan x="60" y="2723.8">• MongoDB and Algolia can get out of sync after a failed write; a reliable retry/outbox workflow is future work.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="20">
+<tspan x="44" y="2845.0">Talk track: “We connect a searchable catalog, campaign setup, context-based ad selection and background measurement.”</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="17">
+<tspan x="44" y="2882.0">Solid arrows = implemented paths shown here. Numbered cards = explanatory journey, not measured performance.</tspan>
+</text>
+</svg>

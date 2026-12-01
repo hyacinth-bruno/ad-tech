@@ -67,6 +67,25 @@ Being direct about this because it matters more than it looks like it does:
 
 ## Local setup
 
+For an existing installation, open Docker Desktop and start the whole demo from
+one terminal:
+
+```bash
+cd /Users/bruno.mbachu/Desktop/retail-media-demo
+npm run dev
+```
+
+`npm start` is an alias for the same local development launcher. It starts the
+Docker dependencies, waits for their ports, builds the shared package and starts
+all four app processes using the existing Keychain wrappers. Logs are prefixed
+with each service name. Keep the terminal open; Ctrl+C stops the app process
+groups and leaves Docker/data running. If an app exits, the launcher stops the
+other apps so the failure is visible. It refuses to start over occupied app
+ports; stop earlier demo processes before switching to this command. It does
+not configure automatic restart after a crash or reboot.
+
+First-time installation and individual service commands:
+
 ```bash
 # 1. Infra
 docker compose up -d          # mongo :27017, redis :6379, rabbitmq :5672 (+ UI on :15672)
