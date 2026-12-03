@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="2390" viewBox="0 0 1620 2390" role="img" aria-labelledby="title desc">
+<title id="title">Redis, BullMQ and RabbitMQ in Northstar</title><desc id="desc">Three simple flows with implementation file references: Redis frequency limits, BullMQ background ad statistics and RabbitMQ campaign announcements.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#243047" stroke-width="1.5"/></marker></defs>
+<rect width="1620" height="2390" fill="#fffdf7"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="39">
+<tspan x="45" y="67.0">Redis, BullMQ &amp; RabbitMQ — in our demo</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="23">
+<tspan x="48" y="111.0">Three tools, three clear jobs. Follow each row from left to right.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="48" y="153.0">Redis = shared storage    |    BullMQ = a job library using Redis    |    RabbitMQ = a message server</tspan>
+</text>
+<polyline points="45,189 1555,189" fill="none" stroke="#c2c8ce" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="30">
+<tspan x="48" y="250.0">1   REDIS: “Can this browser receive this ad again?”</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="50" y="289.0">Like a tally counter at the door. It checks a limit before we return the ad.</tspan>
+</text>
+<rect x="50" y="322" width="420" height="155" rx="12" fill="#e1ecff" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="70" y="363.0">AD REQUEST</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="70" y="402.0">Shopper visits a page.</tspan>
+<tspan x="70" y="430.6">The service finds a campaign.</tspan>
+</text>
+<rect x="590" y="322" width="420" height="155" rx="12" fill="#e5f4e3" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="610" y="363.0">REDIS COUNTER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="610" y="402.0">Increase its browser/day count.</tspan>
+<tspan x="610" y="430.6">Example: 2 becomes 3.</tspan>
+</text>
+<rect x="1130" y="322" width="420" height="155" rx="12" fill="#e1ecff" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="1150" y="363.0">ALLOW OR SKIP</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="1150" y="402.0">Under the limit? Allow it.</tspan>
+<tspan x="1150" y="430.6">Over the limit? Try another ad.</tspan>
+</text>
+<polyline points="482,399 578,399" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1022,399 1118,399" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="52" y="522.0">Example key: freq:campaign-123:browser-456:2026-12-01     Value: 3</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="52" y="559.0">The limit is per campaign + browser + day. Keys expire at UTC midnight.</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="20">
+<tspan x="52" y="609.0">CODE TO OPEN  /  paths start at the project folder</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="641.0">services/ad-delivery-api/src/routes/serve.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="641.0">Requests the cap check</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="670.0">services/ad-delivery-api/src/lib/frequencyCap.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="670.0">Increments, checks and expires the counter</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="699.0">services/ad-delivery-api/src/lib/redis.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="699.0">Connects the service to Redis</tspan>
+</text>
+<polyline points="45,743 1555,743" fill="none" stroke="#c2c8ce" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="30">
+<tspan x="48" y="807.0">2   BULLMQ: “Please update the ad statistics.”</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="50" y="846.0">Like a work tray. The API leaves a job; the worker handles it afterward.</tspan>
+</text>
+<rect x="50" y="881" width="330" height="180" rx="12" fill="#e1ecff" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="70" y="922.0">AD API</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="70" y="961.0">Ad served or clicked.</tspan>
+<tspan x="70" y="989.6">Create an impression</tspan>
+<tspan x="70" y="1018.2">or click job.</tspan>
+</text>
+<rect x="440" y="881" width="330" height="180" rx="12" fill="#fff1cf" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="460" y="922.0">BULLMQ + REDIS</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="460" y="961.0">Queue: ad-events</tspan>
+<tspan x="460" y="989.6">Redis holds the jobs.</tspan>
+<tspan x="460" y="1018.2">BullMQ manages them.</tspan>
+</text>
+<rect x="830" y="881" width="330" height="180" rx="12" fill="#fff1cf" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="850" y="922.0">WORKER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="850" y="961.0">Picks up the job.</tspan>
+<tspan x="850" y="989.6">Updates the campaign’s</tspan>
+<tspan x="850" y="1018.2">daily count.</tspan>
+</text>
+<rect x="1220" y="881" width="330" height="180" rx="12" fill="#e5f4e3" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="1240" y="922.0">MONGODB</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="1240" y="961.0">Stores daily totals:</tspan>
+<tspan x="1240" y="989.6">impressions: 100</tspan>
+<tspan x="1240" y="1018.2">clicks: 8</tspan>
+</text>
+<polyline points="392,968 428,968" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="782,968 818,968" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1172,968 1208,968" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="52" y="1110.0">The response waits for the job to enter the queue, not for the MongoDB update.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="52" y="1146.0">Worker stopped? Jobs can wait. Processing failed? Up to 5 total attempts. Retries can duplicate counts.</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="20">
+<tspan x="52" y="1196.0">CODE TO OPEN</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1228.0">services/ad-delivery-api/src/routes/serve.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1228.0">Adds served-ad and click events</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1257.0">services/ad-delivery-api/src/lib/queue.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1257.0">Creates the queue and retry settings</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1286.0">services/worker/src/adEventsWorker.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1286.0">Processes jobs and increases daily totals</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1315.0">services/worker/src/models/CampaignStats.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1315.0">Defines the MongoDB statistics record</tspan>
+</text>
+<polyline points="45,1361 1555,1361" fill="none" stroke="#c2c8ce" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="30">
+<tspan x="48" y="1425.0">3   RABBITMQ: “A campaign has changed.”</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="50" y="1464.0">Like a delivery service for announcements. Interested services can have their own inboxes.</tspan>
+</text>
+<rect x="50" y="1499" width="420" height="180" rx="12" fill="#e1ecff" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="70" y="1540.0">CAMPAIGN API</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="70" y="1579.0">Save a campaign, or</tspan>
+<tspan x="70" y="1607.6">change its status.</tspan>
+<tspan x="70" y="1636.2">Publish a change message.</tspan>
+</text>
+<rect x="590" y="1499" width="420" height="180" rx="12" fill="#fff1cf" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="610" y="1540.0">RABBITMQ</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="610" y="1579.0">Receives the announcement.</tspan>
+<tspan x="610" y="1607.6">Routes it into the worker’s</tspan>
+<tspan x="610" y="1636.2">campaign-events inbox.</tspan>
+</text>
+<rect x="1130" y="1499" width="420" height="180" rx="12" fill="#fff1cf" stroke="#243047" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="25">
+<tspan x="1150" y="1540.0">WORKER CONSUMER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="1150" y="1579.0">Reads and logs the message.</tspan>
+<tspan x="1150" y="1607.6">Acknowledges it:</tspan>
+<tspan x="1150" y="1636.2">“I have handled this.”</tspan>
+</text>
+<polyline points="482,1585 578,1585" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="1022,1585 1118,1585" fill="none" stroke="#243047" stroke-width="2" marker-end="url(#arrow)"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="52" y="1726.0">Messages: campaign.created  /  campaign.status_changed</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="21">
+<tspan x="52" y="1762.0">Current use: log campaign changes. Algolia indexing is done directly by the campaign API.</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="20">
+<tspan x="52" y="1812.0">CODE TO OPEN</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1844.0">services/campaign-api/src/routes/campaigns.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1844.0">Publishes after creating or changing a campaign</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1873.0">services/campaign-api/src/lib/rabbitmq.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1873.0">Connects and sends the announcement</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="1902.0">services/worker/src/campaignEventsConsumer.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="1050" y="1902.0">Receives, logs and acknowledges it</tspan>
+</text>
+<polyline points="45,1947 1555,1947" fill="none" stroke="#c2c8ce" stroke-width="2"/>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="28">
+<tspan x="48" y="2008.0">HOW THEY FIT TOGETHER</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="52" y="2051.0">Redis and RabbitMQ run as separate Docker services. BullMQ runs inside our Node.js processes.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="52" y="2093.0">One worker process runs BOTH consumers: BullMQ ad jobs + RabbitMQ campaign messages.</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="22">
+<tspan x="52" y="2135.0">These are separate paths. Ad clicks do not pass through RabbitMQ.</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="52" y="2189.0">services/worker/src/index.ts</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="650" y="2189.0">Starts both consumers</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="52" y="2224.0">docker-compose.yml</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="19">
+<tspan x="650" y="2224.0">Starts Redis, RabbitMQ and MongoDB</tspan>
+</text>
+<text fill="#243047" font-family="Comic Sans MS, Chalkboard, cursive" font-size="24">
+<tspan x="52" y="2297.0">Remember: Redis counts &amp; stores. BullMQ organizes jobs. RabbitMQ delivers announcements.</tspan>
+</text>
+<text fill="#465369" font-family="Comic Sans MS, Chalkboard, cursive" font-size="18">
+<tspan x="52" y="2338.0">An impression here means “served by the API”, not verified as seen. This board shows the current code.</tspan>
+</text>
+</svg>

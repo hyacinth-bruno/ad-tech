@@ -1,0 +1,4671 @@
+{
+  "runId": "sim-20261127083435",
+  "synthetic": true,
+  "startedAt": "2026-11-27T08:34:35.569Z",
+  "limits": {
+    "journeys": 120,
+    "clicks": 80,
+    "shoppers": 2
+  },
+  "campaigns": [
+    {
+      "id": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "name": "360fly - Panoramic 360° HD Video Camera - Black",
+      "placements": [
+        "category",
+        "pdp",
+        "search"
+      ]
+    },
+    {
+      "id": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "name": "Magic Bullet - Blender - Black",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089dc396dc90c47cfed7f7",
+      "sku": "BB-1508022",
+      "name": "Avanti - 0.7 Cu. Ft. Compact Microwave - Black/Stainless Steel",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089dbe96dc90c47cfed7f2",
+      "sku": "BB-2903538",
+      "name": "Denon - Soundbar with Wireless Subwoofer - Black",
+      "placements": [
+        "category"
+      ]
+    },
+    {
+      "id": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "name": "Jabra - Sport Coach Wireless Sports Earbuds - Blue",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089dae96dc90c47cfed7e7",
+      "sku": "BB-5597704",
+      "name": "SanDisk - Cruzer Fit 32GB USB Flash Drive - Black",
+      "placements": [
+        "search",
+        "category"
+      ]
+    },
+    {
+      "id": "6b089da996dc90c47cfed7e2",
+      "sku": "BB-3076048",
+      "name": "SanDisk - SSD Plus 120GB Internal Serial ATA Solid State Drive - Black",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b089da296dc90c47cfed7dc",
+      "sku": "BB-2240021",
+      "name": "G-Technology - G-DRIVE (Gen 6) 2TB External USB 3.0/2.0, FireWire 800 and eSATA Hard Drive - Silver",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089d9e96dc90c47cfed7d7",
+      "sku": "BB-4457700",
+      "name": "Huawei - Smartwatch 42mm Stainless Steel - Black Stainless Steel",
+      "placements": [
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "name": "Nikon - D3200 DSLR Camera with 18-55mm VR Lens - Black",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089d9296dc90c47cfed7cd",
+      "sku": "BB-7401097",
+      "name": "iHome - Bluetooth Speaker - Black",
+      "placements": [
+        "search",
+        "category"
+      ]
+    },
+    {
+      "id": "6b089ca496dc90c47cfed759",
+      "sku": "BB-6065263",
+      "name": "Dynex™ - Camera Case - Black",
+      "placements": [
+        "search",
+        "category"
+      ]
+    },
+    {
+      "id": "6b089c9d96dc90c47cfed752",
+      "sku": "BB-7536185",
+      "name": "Insignia™ - Mouse Pad - Black",
+      "placements": [
+        "category"
+      ]
+    },
+    {
+      "id": "6b089c9896dc90c47cfed74d",
+      "sku": "BB-8480823",
+      "name": "Cuisinart - 4-Cup Coffeemaker - Multi",
+      "placements": [
+        "category"
+      ]
+    },
+    {
+      "id": "6b089c9296dc90c47cfed748",
+      "sku": "BB-8767099",
+      "name": "Asus - 24\" LED HD Monitor - Black",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c8696dc90c47cfed741",
+      "sku": "BB-5796018",
+      "name": "Modal - Earbud Headphones - Black",
+      "placements": [
+        "search",
+        "category"
+      ]
+    },
+    {
+      "id": "6b089c6796dc90c47cfed727",
+      "sku": "BB-2077079",
+      "name": "Insignia™ - Tablet - 8\" - Intel Atom - 32GB - Black",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c6196dc90c47cfed722",
+      "sku": "BB-1581921",
+      "name": "Apple - MacBook Air® (Latest Model) - 13.3\" Display - Intel Core i5 - 4GB Memory - 128GB Flash Storage - Silver",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b089c5b96dc90c47cfed71d",
+      "sku": "BB-6571476",
+      "name": "Linksys - Wireless-N Router with 4-Port Ethernet Switch - Black",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b089c5496dc90c47cfed717",
+      "sku": "BB-9142065",
+      "name": "Danby - 2.6 Cu. Ft. Compact Refrigerator - Black",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c4496dc90c47cfed710",
+      "sku": "BB-8964256",
+      "name": "Mind Reader - Mini Refrigerator - Black/Silver",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c3f96dc90c47cfed70b",
+      "sku": "BB-2464225",
+      "name": "Canon - PIXMA iP110 Wireless Printer - Black",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b089c3a96dc90c47cfed706",
+      "sku": "BB-9108654",
+      "name": "HP - P2035 Laserjet Printer - Gray",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b089c3596dc90c47cfed701",
+      "sku": "BB-1260591",
+      "name": "Logitech - F310 Gaming Pad - Blue/Black",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c3096dc90c47cfed6fc",
+      "sku": "BB-4639400",
+      "name": "Apple - Magic Mouse 2 - Silver",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c2b96dc90c47cfed6f7",
+      "sku": "BB-5975092",
+      "name": "Das Keyboard - Model S Professional Keyboard for Mac - Black",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "name": "Cuisinart - Grind & Brew Coffee Maker - Black",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c1a96dc90c47cfed6ec",
+      "sku": "BB-2634315",
+      "name": "FoodSaver - Vacuum Food Sealer - Silver",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c1596dc90c47cfed6e7",
+      "sku": "BB-2888377",
+      "name": "SpeakerCraft - 6-1/2\" In-Ceiling Speakers (5-Pack) - White",
+      "placements": [
+        "search",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c1096dc90c47cfed6e2",
+      "sku": "BB-1653949",
+      "name": "BenQ - RL2455HM Widescreen LCD Monitor - Black, Red",
+      "placements": [
+        "search",
+        "category"
+      ]
+    },
+    {
+      "id": "6b089c0b96dc90c47cfed6dd",
+      "sku": "BB-6813362",
+      "name": "Canon - Camera Bag - Black",
+      "placements": [
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b089c0596dc90c47cfed6d8",
+      "sku": "BB-3827189",
+      "name": "Apple - MacBook Air® (Latest Model) - 11.6\" Display - Intel Core i5 - 4GB Memory - 128GB Flash Storage - Silver",
+      "placements": [
+        "category"
+      ]
+    },
+    {
+      "id": "6b089bf196dc90c47cfed6cd",
+      "sku": "BB-3817099",
+      "name": "Insignia - Bluetooth Headphones - Gray",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b08987f2c8ac3190b51afc0",
+      "sku": "BB-5352061",
+      "name": "3DR - Solo Gimbal - Black",
+      "placements": [
+        "category"
+      ]
+    },
+    {
+      "id": "6b088855ca0a32313caafdb9",
+      "sku": "BB-1509395",
+      "name": "Brother - TN310M High-Yield Toner Cartridge - Magenta",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6a81756dc03975c73728fca9",
+      "sku": "ACME-PROT-001",
+      "name": "Whey Protein 1kg",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b0887cfca0a32313caafd90",
+      "sku": "BB-4357900",
+      "name": "Apple - MacBook® Pro - 15.4\" Display - Intel Core i7 - 16GB Memory - 1TB Flash Storage - Silver",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b08424868a1d62582c68637",
+      "sku": "BB-7498248",
+      "name": "OtterBox - Resurgence External Battery Case for Apple® iPhone® 5 and 5s - Teal Shimmer",
+      "placements": [
+        "category"
+      ]
+    },
+    {
+      "id": "6b0841f968a1d62582c6862d",
+      "sku": "BB-9960507",
+      "name": "Hoover - WindTunnel T-Series HEPA Bagged Upright Vacuum - Seaside Blue",
+      "placements": [
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b082ab4aaf8b785db5273cb",
+      "sku": "SPORT-TEE-001",
+      "name": "Sports T-Shirt",
+      "placements": [
+        "search"
+      ]
+    }
+  ],
+  "journeys": [
+    {
+      "shopper": 1,
+      "targetCampaign": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "placement": "category",
+      "category": "360 & Panoramic Cameras",
+      "at": "2026-11-27T08:34:37.142Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "360 & Panoramic Cameras",
+          "campaignId": "6b08a74efd941bec8b5b27e3"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b08a74efd941bec8b5b27e3"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b08a74efd941bec8b5b27e3",
+      "headline": "Explore 360fly - Panoramic 360° HD Video Camera - Black",
+      "destination": "/shop/products/BB-9131042",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "placement": "pdp",
+      "category": "360 & Panoramic Cameras",
+      "at": "2026-11-27T08:34:39.525Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b08a74efd941bec8b5b27e3"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089d9896dc90c47cfed7d2"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089d9896dc90c47cfed7d2"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089d9896dc90c47cfed7d2",
+      "headline": "[Demo 29] DSLR camera discovery",
+      "destination": "/shop/products/BB-4826999",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "placement": "search",
+      "category": "360 & Panoramic Cameras",
+      "query": "360fly Panoramic 360° HD Video Camera",
+      "at": "2026-11-27T08:34:40.781Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "360 & Panoramic Cameras"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "placement": "search",
+      "category": "Single-Serve Blenders",
+      "query": "Magic Bullet Blender",
+      "at": "2026-11-27T08:34:44.017Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Single-Serve Blenders",
+          "campaignId": "6b089dca96dc90c47cfed7fc"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Appliances",
+          "campaignId": "6b089dca96dc90c47cfed7fc"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Appliances",
+          "campaignId": "6b089dca96dc90c47cfed7fc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dca96dc90c47cfed7fc",
+      "headline": "[Demo 37] Blender across all placements",
+      "destination": "/shop/products/BB-1013848",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "placement": "category",
+      "category": "Single-Serve Blenders",
+      "at": "2026-11-27T08:34:45.460Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Single-Serve Blenders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "placement": "pdp",
+      "category": "Single-Serve Blenders",
+      "at": "2026-11-27T08:34:48.311Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089dc396dc90c47cfed7f7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089dc396dc90c47cfed7f7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dc396dc90c47cfed7f7",
+      "headline": "[Demo 36] Compact microwave discovery",
+      "destination": "/shop/products/BB-1508022",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dc396dc90c47cfed7f7",
+      "sku": "BB-1508022",
+      "placement": "category",
+      "category": "Countertop Microwaves",
+      "at": "2026-11-27T08:34:49.347Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Countertop Microwaves"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dc396dc90c47cfed7f7",
+      "sku": "BB-1508022",
+      "placement": "pdp",
+      "category": "Countertop Microwaves",
+      "at": "2026-11-27T08:34:52.220Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c4496dc90c47cfed710"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c4496dc90c47cfed710"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c4496dc90c47cfed710",
+      "headline": "[Demo 13] Broad refrigerator targeting",
+      "destination": "/shop/products/BB-8964256",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dbe96dc90c47cfed7f2",
+      "sku": "BB-2903538",
+      "placement": "category",
+      "category": "Sound Bars",
+      "at": "2026-11-27T08:34:53.385Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Sound Bars",
+          "campaignId": "6b089dbe96dc90c47cfed7f2"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089db896dc90c47cfed7ed"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dbe96dc90c47cfed7f2",
+      "headline": "[Demo 35] Soundbar category discovery",
+      "destination": "/shop/products/BB-2903538",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "placement": "search",
+      "category": "Earbud & In-Ear Headphones",
+      "query": "Jabra Sport Coach Wireless Sports Earbuds",
+      "at": "2026-11-27T08:34:55.005Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones",
+          "campaignId": "6b089db896dc90c47cfed7ed"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089db896dc90c47cfed7ed"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089c1596dc90c47cfed6e7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089db896dc90c47cfed7ed",
+      "headline": "[Demo 34] Wireless earbuds discovery",
+      "destination": "/shop/products/BB-7251027",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "placement": "category",
+      "category": "Earbud & In-Ear Headphones",
+      "at": "2026-11-27T08:34:56.927Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones",
+          "campaignId": "6b089c8696dc90c47cfed741"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089c1596dc90c47cfed6e7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c8696dc90c47cfed741",
+      "headline": "[Demo 23] Minimum budget configuration",
+      "destination": "/shop/products/BB-5796018",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "placement": "pdp",
+      "category": "Earbud & In-Ear Headphones",
+      "at": "2026-11-27T08:34:58.018Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089c1596dc90c47cfed6e7"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1596dc90c47cfed6e7",
+      "headline": "[Demo 05] Search and product-page speakers",
+      "destination": "/shop/products/BB-2888377",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dae96dc90c47cfed7e7",
+      "sku": "BB-5597704",
+      "placement": "search",
+      "category": "USB Flash Drives",
+      "query": "SanDisk Cruzer Fit 32GB USB Flash Drive",
+      "at": "2026-11-27T08:34:59.183Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "USB Flash Drives",
+          "campaignId": "6b089dae96dc90c47cfed7e7"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089dae96dc90c47cfed7e7"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089dae96dc90c47cfed7e7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da296dc90c47cfed7dc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dae96dc90c47cfed7e7",
+      "headline": "[Demo 33] USB flash drive essentials",
+      "destination": "/shop/products/BB-5597704",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089dae96dc90c47cfed7e7",
+      "sku": "BB-5597704",
+      "placement": "category",
+      "category": "USB Flash Drives",
+      "at": "2026-11-27T08:35:01.089Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "USB Flash Drives"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089da996dc90c47cfed7e2",
+      "sku": "BB-3076048",
+      "placement": "search",
+      "category": "Solid State Drives",
+      "query": "SanDisk SSD Plus 120GB Internal Serial ATA Solid State Drive",
+      "at": "2026-11-27T08:35:04.004Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Solid State Drives"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da996dc90c47cfed7e2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da996dc90c47cfed7e2"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da296dc90c47cfed7dc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089da996dc90c47cfed7e2",
+      "headline": "[Demo 32] Solid-state storage in search",
+      "destination": "/shop/products/BB-3076048",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089da296dc90c47cfed7dc",
+      "sku": "BB-2240021",
+      "placement": "category",
+      "category": "External Hard Drives",
+      "at": "2026-11-27T08:35:05.326Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "External Hard Drives",
+          "campaignId": "6b089da296dc90c47cfed7dc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c9296dc90c47cfed748"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089da296dc90c47cfed7dc",
+      "headline": "[Demo 31] External storage discovery",
+      "destination": "/shop/products/BB-2240021",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089da296dc90c47cfed7dc",
+      "sku": "BB-2240021",
+      "placement": "pdp",
+      "category": "External Hard Drives",
+      "at": "2026-11-27T08:35:07.268Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c9296dc90c47cfed748"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c9296dc90c47cfed748"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c9296dc90c47cfed748",
+      "headline": "[Demo 24] Larger budget configuration",
+      "destination": "/shop/products/BB-8767099",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089d9e96dc90c47cfed7d7",
+      "sku": "BB-4457700",
+      "placement": "pdp",
+      "category": "Smartwatches",
+      "at": "2026-11-27T08:35:08.401Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cell Phones"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cell Phones",
+          "campaignId": "6b089d9e96dc90c47cfed7d7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cell Phones",
+          "campaignId": "6b089d9e96dc90c47cfed7d7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089d9e96dc90c47cfed7d7",
+      "headline": "[Demo 30] Smartwatch on product pages",
+      "destination": "/shop/products/BB-4457700",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "placement": "search",
+      "category": "DSLR Body & Lens",
+      "query": "Nikon D3200 DSLR Camera with 18-55mm VR Lens",
+      "at": "2026-11-27T08:35:09.487Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "DSLR Body & Lens",
+          "campaignId": "6b089d9896dc90c47cfed7d2"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "placement": "category",
+      "category": "DSLR Body & Lens",
+      "at": "2026-11-27T08:35:12.710Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "DSLR Body & Lens"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "placement": "pdp",
+      "category": "DSLR Body & Lens",
+      "at": "2026-11-27T08:35:15.548Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089c0b96dc90c47cfed6dd"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089c0b96dc90c47cfed6dd"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c0b96dc90c47cfed6dd",
+      "headline": "[Demo 03] Product-page camera bag",
+      "destination": "/shop/products/BB-6813362",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089d9296dc90c47cfed7cd",
+      "sku": "BB-7401097",
+      "placement": "search",
+      "category": "Audio",
+      "query": "iHome Bluetooth Speaker",
+      "at": "2026-11-27T08:35:16.618Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Audio",
+          "campaignId": "6b089dbe96dc90c47cfed7f2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089d9296dc90c47cfed7cd"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089d9296dc90c47cfed7cd"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089d9296dc90c47cfed7cd",
+      "headline": "[Demo 28] Portable Bluetooth speaker",
+      "destination": "/shop/products/BB-7401097",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089d9296dc90c47cfed7cd",
+      "sku": "BB-7401097",
+      "placement": "category",
+      "category": "Audio",
+      "at": "2026-11-27T08:35:19.480Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Audio",
+          "campaignId": "6b089dbe96dc90c47cfed7f2"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dbe96dc90c47cfed7f2",
+      "headline": "[Demo 35] Soundbar category discovery",
+      "destination": "/shop/products/BB-2903538",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089ca496dc90c47cfed759",
+      "sku": "BB-6065263",
+      "placement": "search",
+      "category": "Camera Bags & Cases",
+      "query": "Dynex™ Camera Case",
+      "at": "2026-11-27T08:35:20.414Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Camera Bags & Cases",
+          "campaignId": "6b089ca496dc90c47cfed759"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089ca496dc90c47cfed759"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089ca496dc90c47cfed759"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089c0b96dc90c47cfed6dd"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089ca496dc90c47cfed759",
+      "headline": "[Demo 27] A little room for your next camera adventure",
+      "destination": "/shop/products/BB-6065263",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089ca496dc90c47cfed759",
+      "sku": "BB-6065263",
+      "placement": "category",
+      "category": "Camera Bags & Cases",
+      "at": "2026-11-27T08:35:23.680Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Camera Bags & Cases"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c9d96dc90c47cfed752",
+      "sku": "BB-7536185",
+      "placement": "category",
+      "category": "Mouse & Wrist Pads",
+      "at": "2026-11-27T08:35:26.519Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Mouse & Wrist Pads",
+          "campaignId": "6b089c9d96dc90c47cfed752"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6796dc90c47cfed727"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c9d96dc90c47cfed752",
+      "headline": "[Demo 26] Creative without an image",
+      "destination": "/shop/products/BB-7536185",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c9896dc90c47cfed74d",
+      "sku": "BB-8480823",
+      "placement": "category",
+      "category": "Coffee, Tea & Espresso",
+      "at": "2026-11-27T08:35:28.232Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Coffee, Tea & Espresso",
+          "campaignId": "6b089c9896dc90c47cfed74d"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c4496dc90c47cfed710"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c9896dc90c47cfed74d",
+      "headline": "[Demo 25] Category names with punctuation",
+      "destination": "/shop/products/BB-8480823",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c9296dc90c47cfed748",
+      "sku": "BB-8767099",
+      "placement": "category",
+      "category": "LED Monitors",
+      "at": "2026-11-27T08:35:30.172Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "LED Monitors"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c9296dc90c47cfed748",
+      "sku": "BB-8767099",
+      "placement": "pdp",
+      "category": "LED Monitors",
+      "at": "2026-11-27T08:35:32.998Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6796dc90c47cfed727"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6796dc90c47cfed727"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c6796dc90c47cfed727",
+      "headline": "[Demo 17] Tablet cart and demo checkout",
+      "destination": "/shop/products/BB-2077079",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c8696dc90c47cfed741",
+      "sku": "BB-5796018",
+      "placement": "search",
+      "category": "Earbud & In-Ear Headphones",
+      "query": "Modal Earbud Headphones",
+      "at": "2026-11-27T08:35:34.079Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones",
+          "campaignId": "6b089c8696dc90c47cfed741"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089c8696dc90c47cfed741"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c8696dc90c47cfed741",
+      "sku": "BB-5796018",
+      "placement": "category",
+      "category": "Earbud & In-Ear Headphones",
+      "at": "2026-11-27T08:35:37.324Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c6796dc90c47cfed727",
+      "sku": "BB-2077079",
+      "placement": "category",
+      "category": "All Tablets",
+      "at": "2026-11-27T08:35:40.182Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "All Tablets"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c6796dc90c47cfed727",
+      "sku": "BB-2077079",
+      "placement": "pdp",
+      "category": "All Tablets",
+      "at": "2026-11-27T08:35:43.019Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c3096dc90c47cfed6fc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c3096dc90c47cfed6fc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3096dc90c47cfed6fc",
+      "headline": "[Demo 09] Three daily mouse impressions",
+      "destination": "/shop/products/BB-4639400",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c6196dc90c47cfed722",
+      "sku": "BB-1581921",
+      "placement": "search",
+      "category": "MacBooks",
+      "query": "Apple MacBook Air® (Latest Model)",
+      "at": "2026-11-27T08:35:44.021Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "MacBooks",
+          "campaignId": "6b089c0596dc90c47cfed6d8"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6196dc90c47cfed722"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6196dc90c47cfed722"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c3096dc90c47cfed6fc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c6196dc90c47cfed722",
+      "headline": "[Demo 16] Apple brand search",
+      "destination": "/shop/products/BB-1581921",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c5b96dc90c47cfed71d",
+      "sku": "BB-6571476",
+      "placement": "search",
+      "category": "Wireless Routers",
+      "query": "Linksys Wireless-N Router with 4-Port Ethernet Switch",
+      "at": "2026-11-27T08:35:45.437Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Wireless Routers"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c5b96dc90c47cfed71d"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c5b96dc90c47cfed71d"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c2b96dc90c47cfed6f7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c5b96dc90c47cfed71d",
+      "headline": "[Demo 15] Router with several keywords",
+      "destination": "/shop/products/BB-6571476",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c5496dc90c47cfed717",
+      "sku": "BB-9142065",
+      "placement": "category",
+      "category": "All Refrigerators",
+      "at": "2026-11-27T08:35:47.265Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "All Refrigerators",
+          "campaignId": "6b089c5496dc90c47cfed717"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1f96dc90c47cfed6f1"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c5496dc90c47cfed717",
+      "headline": "[Demo 14] Narrow refrigerator targeting",
+      "destination": "/shop/products/BB-9142065",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c5496dc90c47cfed717",
+      "sku": "BB-9142065",
+      "placement": "pdp",
+      "category": "All Refrigerators",
+      "at": "2026-11-27T08:35:49.208Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1f96dc90c47cfed6f1"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1f96dc90c47cfed6f1"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1f96dc90c47cfed6f1",
+      "headline": "[Demo 07] Coffee across all placements",
+      "destination": "/shop/products/BB-9360906",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c4496dc90c47cfed710",
+      "sku": "BB-8964256",
+      "placement": "category",
+      "category": "Compact Refrigerators",
+      "at": "2026-11-27T08:35:50.243Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Compact Refrigerators"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c4496dc90c47cfed710",
+      "sku": "BB-8964256",
+      "placement": "pdp",
+      "category": "Compact Refrigerators",
+      "at": "2026-11-27T08:35:53.082Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1a96dc90c47cfed6ec"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1a96dc90c47cfed6ec"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1a96dc90c47cfed6ec",
+      "headline": "[Demo 06] Category and product-page sealer",
+      "destination": "/shop/products/BB-2634315",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3f96dc90c47cfed70b",
+      "sku": "BB-2464225",
+      "placement": "search",
+      "category": "All Printers",
+      "query": "Canon PIXMA iP110 Wireless Printer",
+      "at": "2026-11-27T08:35:54.109Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "All Printers"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Office Electronics",
+          "campaignId": "6b089c3f96dc90c47cfed70b"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Office Electronics",
+          "campaignId": "6b089c3f96dc90c47cfed70b"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Office Electronics"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3f96dc90c47cfed70b",
+      "headline": "[Demo 12] Printer candidate with cap five",
+      "destination": "/shop/products/BB-2464225",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3a96dc90c47cfed706",
+      "sku": "BB-9108654",
+      "placement": "search",
+      "category": "All-In-One Printers",
+      "query": "HP P2035 Laserjet Printer",
+      "at": "2026-11-27T08:35:56.072Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "All-In-One Printers"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Office Electronics",
+          "campaignId": "6b089c3a96dc90c47cfed706"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Office Electronics"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3596dc90c47cfed701",
+      "sku": "BB-1260591",
+      "placement": "search",
+      "category": "Game Pads",
+      "query": "Logitech F310 Gaming Pad",
+      "at": "2026-11-27T08:35:59.270Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Game Pads",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Video Games",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Video Games",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3596dc90c47cfed701",
+      "headline": "[Demo 10] Fifty daily game-pad impressions",
+      "destination": "/shop/products/BB-1260591",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3596dc90c47cfed701",
+      "sku": "BB-1260591",
+      "placement": "category",
+      "category": "Game Pads",
+      "at": "2026-11-27T08:36:01.103Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Game Pads",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Video Games",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3596dc90c47cfed701",
+      "headline": "[Demo 10] Fifty daily game-pad impressions",
+      "destination": "/shop/products/BB-1260591",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3596dc90c47cfed701",
+      "sku": "BB-1260591",
+      "placement": "pdp",
+      "category": "Game Pads",
+      "at": "2026-11-27T08:36:02.082Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Video Games",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Video Games",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Video Games",
+          "campaignId": "6b089c3596dc90c47cfed701"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3596dc90c47cfed701",
+      "headline": "[Demo 10] Fifty daily game-pad impressions",
+      "destination": "/shop/products/BB-1260591",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3096dc90c47cfed6fc",
+      "sku": "BB-4639400",
+      "placement": "category",
+      "category": "Mice",
+      "at": "2026-11-27T08:36:03.147Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Mice"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c3096dc90c47cfed6fc",
+      "sku": "BB-4639400",
+      "placement": "pdp",
+      "category": "Mice",
+      "at": "2026-11-27T08:36:06.033Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c2b96dc90c47cfed6f7",
+      "sku": "BB-5975092",
+      "placement": "category",
+      "category": "Wired & USB Keyboards",
+      "at": "2026-11-27T08:36:08.981Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Wired & USB Keyboards"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c2b96dc90c47cfed6f7",
+      "sku": "BB-5975092",
+      "placement": "pdp",
+      "category": "Wired & USB Keyboards",
+      "at": "2026-11-27T08:36:11.824Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "placement": "search",
+      "category": "Multi-Cup Coffee Makers",
+      "query": "Cuisinart Grind & Brew Coffee Maker",
+      "at": "2026-11-27T08:36:14.806Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Multi-Cup Coffee Makers"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "placement": "category",
+      "category": "Multi-Cup Coffee Makers",
+      "at": "2026-11-27T08:36:18.010Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Multi-Cup Coffee Makers"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "placement": "pdp",
+      "category": "Multi-Cup Coffee Makers",
+      "at": "2026-11-27T08:36:20.860Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1a96dc90c47cfed6ec"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1a96dc90c47cfed6ec",
+      "headline": "[Demo 06] Category and product-page sealer",
+      "destination": "/shop/products/BB-2634315",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1a96dc90c47cfed6ec",
+      "sku": "BB-2634315",
+      "placement": "category",
+      "category": "Vacuum Sealers",
+      "at": "2026-11-27T08:36:21.895Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Vacuum Sealers"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1a96dc90c47cfed6ec",
+      "sku": "BB-2634315",
+      "placement": "pdp",
+      "category": "Vacuum Sealers",
+      "at": "2026-11-27T08:36:24.751Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1596dc90c47cfed6e7",
+      "sku": "BB-2888377",
+      "placement": "search",
+      "category": "In-Ceiling Speakers",
+      "query": "SpeakerCraft 6-1/2\" In-Ceiling Speakers (5-Pack)",
+      "at": "2026-11-27T08:36:27.674Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "In-Ceiling Speakers"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1596dc90c47cfed6e7",
+      "sku": "BB-2888377",
+      "placement": "pdp",
+      "category": "In-Ceiling Speakers",
+      "at": "2026-11-27T08:36:30.889Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1096dc90c47cfed6e2",
+      "sku": "BB-1653949",
+      "placement": "search",
+      "category": "All Monitors",
+      "query": "BenQ RL2455HM Widescreen LCD Monitor",
+      "at": "2026-11-27T08:36:34.012Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "All Monitors",
+          "campaignId": "6b089c1096dc90c47cfed6e2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c1096dc90c47cfed6e2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c1096dc90c47cfed6e2"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1096dc90c47cfed6e2",
+      "headline": "[Demo 04] Search and category monitor",
+      "destination": "/shop/products/BB-1653949",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c1096dc90c47cfed6e2",
+      "sku": "BB-1653949",
+      "placement": "category",
+      "category": "All Monitors",
+      "at": "2026-11-27T08:36:35.595Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "All Monitors"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c0b96dc90c47cfed6dd",
+      "sku": "BB-6813362",
+      "placement": "pdp",
+      "category": "Camera Bags & Cases",
+      "at": "2026-11-27T08:36:38.450Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089c0596dc90c47cfed6d8",
+      "sku": "BB-3827189",
+      "placement": "category",
+      "category": "MacBooks",
+      "at": "2026-11-27T08:36:41.406Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "MacBooks",
+          "campaignId": "6b089c0596dc90c47cfed6d8"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c0596dc90c47cfed6d8",
+      "headline": "[Demo 02] Category MacBook",
+      "destination": "/shop/products/BB-3827189",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b089bf196dc90c47cfed6cd",
+      "sku": "BB-3817099",
+      "placement": "search",
+      "category": "Earbud & In-Ear Headphones",
+      "query": "Insignia Bluetooth Headphones",
+      "at": "2026-11-27T08:36:42.283Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089bf196dc90c47cfed6cd"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089bf196dc90c47cfed6cd",
+      "headline": "[Demo 01] Search headphones",
+      "destination": "/shop/products/BB-3817099",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b08987f2c8ac3190b51afc0",
+      "sku": "BB-5352061",
+      "placement": "category",
+      "category": "Gimbals",
+      "at": "2026-11-27T08:36:43.682Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Gimbals",
+          "campaignId": "6b08987f2c8ac3190b51afc0"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Toys, Games & Drones"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b08987f2c8ac3190b51afc0",
+      "headline": "Explore 3DR - Solo Gimbal - Black",
+      "destination": "/shop/products/BB-5352061",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b088855ca0a32313caafdb9",
+      "sku": "BB-1509395",
+      "placement": "search",
+      "category": "Toner",
+      "query": "Brother TN310M High-Yield Toner Cartridge",
+      "at": "2026-11-27T08:36:44.609Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Toner"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Office & School Supplies",
+          "campaignId": "6b088855ca0a32313caafdb9"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Office & School Supplies"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b088855ca0a32313caafdb9",
+      "headline": "Explore Brother - TN310M High-Yield Toner Cartridge - Magent",
+      "destination": "/shop/products/BB-1509395",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b0887cfca0a32313caafd90",
+      "sku": "BB-4357900",
+      "placement": "search",
+      "category": "MacBook Pro",
+      "query": "Apple MacBook® Pro",
+      "at": "2026-11-27T08:36:46.391Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "MacBook Pro"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b0887cfca0a32313caafd90"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b0887cfca0a32313caafd90",
+      "headline": "Explore Apple - MacBook® Pro - 15.4\" Display - Intel Core i7",
+      "destination": "/shop/products/BB-4357900",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b08424868a1d62582c68637",
+      "sku": "BB-7498248",
+      "placement": "category",
+      "category": "iPhone Cases & Clips",
+      "at": "2026-11-27T08:36:48.655Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "iPhone Cases & Clips",
+          "campaignId": "6b08424868a1d62582c68637"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cell Phones",
+          "campaignId": "6b089d9e96dc90c47cfed7d7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b08424868a1d62582c68637",
+      "headline": "Explore OtterBox - Resurgence External Battery Case for Appl",
+      "destination": "/shop/products/BB-7498248",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 1,
+      "targetCampaign": "6b0841f968a1d62582c6862d",
+      "sku": "BB-9960507",
+      "placement": "pdp",
+      "category": "Upright Vacuums",
+      "at": "2026-11-27T08:36:50.386Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "placement": "pdp",
+      "category": "360 & Panoramic Cameras",
+      "at": "2026-11-27T08:36:53.517Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b08a74efd941bec8b5b27e3"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b08a74efd941bec8b5b27e3"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b08a74efd941bec8b5b27e3"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b08a74efd941bec8b5b27e3",
+      "headline": "Explore 360fly - Panoramic 360° HD Video Camera - Black",
+      "destination": "/shop/products/BB-9131042",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "placement": "search",
+      "category": "360 & Panoramic Cameras",
+      "query": "360fly Panoramic 360° HD Video Camera",
+      "at": "2026-11-27T08:36:54.748Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "360 & Panoramic Cameras"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "placement": "category",
+      "category": "Single-Serve Blenders",
+      "at": "2026-11-27T08:36:57.954Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Single-Serve Blenders",
+          "campaignId": "6b089dca96dc90c47cfed7fc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089dca96dc90c47cfed7fc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dca96dc90c47cfed7fc",
+      "headline": "[Demo 37] Blender across all placements",
+      "destination": "/shop/products/BB-1013848",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "placement": "pdp",
+      "category": "Single-Serve Blenders",
+      "at": "2026-11-27T08:36:58.886Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Appliances",
+          "campaignId": "6b089dca96dc90c47cfed7fc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089dc396dc90c47cfed7f7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089dc396dc90c47cfed7f7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dc396dc90c47cfed7f7",
+      "headline": "[Demo 36] Compact microwave discovery",
+      "destination": "/shop/products/BB-1508022",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dc396dc90c47cfed7f7",
+      "sku": "BB-1508022",
+      "placement": "category",
+      "category": "Countertop Microwaves",
+      "at": "2026-11-27T08:36:59.917Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Countertop Microwaves",
+          "campaignId": "6b089dc396dc90c47cfed7f7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c4496dc90c47cfed710"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dc396dc90c47cfed7f7",
+      "headline": "[Demo 36] Compact microwave discovery",
+      "destination": "/shop/products/BB-1508022",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dc396dc90c47cfed7f7",
+      "sku": "BB-1508022",
+      "placement": "pdp",
+      "category": "Countertop Microwaves",
+      "at": "2026-11-27T08:37:00.932Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c4496dc90c47cfed710"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c4496dc90c47cfed710"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c4496dc90c47cfed710",
+      "headline": "[Demo 13] Broad refrigerator targeting",
+      "destination": "/shop/products/BB-8964256",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "placement": "category",
+      "category": "Earbud & In-Ear Headphones",
+      "at": "2026-11-27T08:37:02.005Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones",
+          "campaignId": "6b089db896dc90c47cfed7ed"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089db896dc90c47cfed7ed"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089db896dc90c47cfed7ed",
+      "headline": "[Demo 34] Wireless earbuds discovery",
+      "destination": "/shop/products/BB-7251027",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "placement": "pdp",
+      "category": "Earbud & In-Ear Headphones",
+      "at": "2026-11-27T08:37:03.040Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089db896dc90c47cfed7ed"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089c1596dc90c47cfed6e7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089c1596dc90c47cfed6e7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1596dc90c47cfed6e7",
+      "headline": "[Demo 05] Search and product-page speakers",
+      "destination": "/shop/products/BB-2888377",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dae96dc90c47cfed7e7",
+      "sku": "BB-5597704",
+      "placement": "category",
+      "category": "USB Flash Drives",
+      "at": "2026-11-27T08:37:04.164Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "USB Flash Drives",
+          "campaignId": "6b089dae96dc90c47cfed7e7"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da296dc90c47cfed7dc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dae96dc90c47cfed7e7",
+      "headline": "[Demo 33] USB flash drive essentials",
+      "destination": "/shop/products/BB-5597704",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089da296dc90c47cfed7dc",
+      "sku": "BB-2240021",
+      "placement": "pdp",
+      "category": "External Hard Drives",
+      "at": "2026-11-27T08:37:05.811Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da296dc90c47cfed7dc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da296dc90c47cfed7dc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089da296dc90c47cfed7dc",
+      "headline": "[Demo 31] External storage discovery",
+      "destination": "/shop/products/BB-2240021",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "placement": "search",
+      "category": "DSLR Body & Lens",
+      "query": "Nikon D3200 DSLR Camera with 18-55mm VR Lens",
+      "at": "2026-11-27T08:37:06.820Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "DSLR Body & Lens",
+          "campaignId": "6b089d9896dc90c47cfed7d2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089d9896dc90c47cfed7d2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089d9896dc90c47cfed7d2"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089c0b96dc90c47cfed6dd"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089d9896dc90c47cfed7d2",
+      "headline": "[Demo 29] DSLR camera discovery",
+      "destination": "/shop/products/BB-4826999",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "placement": "category",
+      "category": "DSLR Body & Lens",
+      "at": "2026-11-27T08:37:08.327Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "DSLR Body & Lens"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089d9896dc90c47cfed7d2",
+      "sku": "BB-4826999",
+      "placement": "pdp",
+      "category": "DSLR Body & Lens",
+      "at": "2026-11-27T08:37:11.184Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089c0b96dc90c47cfed6dd"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders",
+          "campaignId": "6b089c0b96dc90c47cfed6dd"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c0b96dc90c47cfed6dd",
+      "headline": "[Demo 03] Product-page camera bag",
+      "destination": "/shop/products/BB-6813362",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089d9296dc90c47cfed7cd",
+      "sku": "BB-7401097",
+      "placement": "category",
+      "category": "Audio",
+      "at": "2026-11-27T08:37:12.244Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Audio",
+          "campaignId": "6b089dbe96dc90c47cfed7f2"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Audio",
+          "campaignId": "6b089c1596dc90c47cfed6e7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dbe96dc90c47cfed7f2",
+      "headline": "[Demo 35] Soundbar category discovery",
+      "destination": "/shop/products/BB-2903538",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089ca496dc90c47cfed759",
+      "sku": "BB-6065263",
+      "placement": "category",
+      "category": "Camera Bags & Cases",
+      "at": "2026-11-27T08:37:13.309Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Camera Bags & Cases",
+          "campaignId": "6b089ca496dc90c47cfed759"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089ca496dc90c47cfed759",
+      "headline": "[Demo 27] A little room for your next camera adventure",
+      "destination": "/shop/products/BB-6065263",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c9296dc90c47cfed748",
+      "sku": "BB-8767099",
+      "placement": "category",
+      "category": "LED Monitors",
+      "at": "2026-11-27T08:37:14.258Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "LED Monitors",
+          "campaignId": "6b089c9296dc90c47cfed748"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c9296dc90c47cfed748"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c9296dc90c47cfed748",
+      "headline": "[Demo 24] Larger budget configuration",
+      "destination": "/shop/products/BB-8767099",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c9296dc90c47cfed748",
+      "sku": "BB-8767099",
+      "placement": "pdp",
+      "category": "LED Monitors",
+      "at": "2026-11-27T08:37:15.321Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c9296dc90c47cfed748"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6796dc90c47cfed727"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c9296dc90c47cfed748",
+      "headline": "[Demo 24] Larger budget configuration",
+      "destination": "/shop/products/BB-8767099",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c8696dc90c47cfed741",
+      "sku": "BB-5796018",
+      "placement": "search",
+      "category": "Earbud & In-Ear Headphones",
+      "query": "Modal Earbud Headphones",
+      "at": "2026-11-27T08:37:16.330Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones",
+          "campaignId": "6b089c8696dc90c47cfed741"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089c8696dc90c47cfed741"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Audio",
+          "campaignId": "6b089c8696dc90c47cfed741"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c8696dc90c47cfed741",
+      "headline": "[Demo 23] Minimum budget configuration",
+      "destination": "/shop/products/BB-5796018",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c8696dc90c47cfed741",
+      "sku": "BB-5796018",
+      "placement": "category",
+      "category": "Earbud & In-Ear Headphones",
+      "at": "2026-11-27T08:37:17.689Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c6796dc90c47cfed727",
+      "sku": "BB-2077079",
+      "placement": "category",
+      "category": "All Tablets",
+      "at": "2026-11-27T08:37:20.533Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "All Tablets",
+          "campaignId": "6b089c6796dc90c47cfed727"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c6796dc90c47cfed727"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c6796dc90c47cfed727",
+      "headline": "[Demo 17] Tablet cart and demo checkout",
+      "destination": "/shop/products/BB-2077079",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c6796dc90c47cfed727",
+      "sku": "BB-2077079",
+      "placement": "pdp",
+      "category": "All Tablets",
+      "at": "2026-11-27T08:37:21.474Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c3096dc90c47cfed6fc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c3096dc90c47cfed6fc"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3096dc90c47cfed6fc",
+      "headline": "[Demo 09] Three daily mouse impressions",
+      "destination": "/shop/products/BB-4639400",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c5496dc90c47cfed717",
+      "sku": "BB-9142065",
+      "placement": "pdp",
+      "category": "All Refrigerators",
+      "at": "2026-11-27T08:37:22.500Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1f96dc90c47cfed6f1"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1f96dc90c47cfed6f1"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1f96dc90c47cfed6f1",
+      "headline": "[Demo 07] Coffee across all placements",
+      "destination": "/shop/products/BB-9360906",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c4496dc90c47cfed710",
+      "sku": "BB-8964256",
+      "placement": "category",
+      "category": "Compact Refrigerators",
+      "at": "2026-11-27T08:37:23.534Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Compact Refrigerators"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c4496dc90c47cfed710",
+      "sku": "BB-8964256",
+      "placement": "pdp",
+      "category": "Compact Refrigerators",
+      "at": "2026-11-27T08:37:26.366Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1f96dc90c47cfed6f1"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1a96dc90c47cfed6ec"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1f96dc90c47cfed6f1",
+      "headline": "[Demo 07] Coffee across all placements",
+      "destination": "/shop/products/BB-9360906",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c3a96dc90c47cfed706",
+      "sku": "BB-9108654",
+      "placement": "search",
+      "category": "All-In-One Printers",
+      "query": "HP P2035 Laserjet Printer",
+      "at": "2026-11-27T08:37:27.399Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "All-In-One Printers"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Office Electronics",
+          "campaignId": "6b089c3a96dc90c47cfed706"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Office Electronics"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c3096dc90c47cfed6fc",
+      "sku": "BB-4639400",
+      "placement": "category",
+      "category": "Mice",
+      "at": "2026-11-27T08:37:30.594Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "Mice",
+          "campaignId": "6b089c3096dc90c47cfed6fc"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089c2b96dc90c47cfed6f7"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c3096dc90c47cfed6fc",
+      "headline": "[Demo 09] Three daily mouse impressions",
+      "destination": "/shop/products/BB-4639400",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c3096dc90c47cfed6fc",
+      "sku": "BB-4639400",
+      "placement": "pdp",
+      "category": "Mice",
+      "at": "2026-11-27T08:37:31.616Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c2b96dc90c47cfed6f7",
+      "sku": "BB-5975092",
+      "placement": "category",
+      "category": "Wired & USB Keyboards",
+      "at": "2026-11-27T08:37:34.573Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Wired & USB Keyboards"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c2b96dc90c47cfed6f7",
+      "sku": "BB-5975092",
+      "placement": "pdp",
+      "category": "Wired & USB Keyboards",
+      "at": "2026-11-27T08:37:37.427Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Computers & Tablets"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "placement": "search",
+      "category": "Multi-Cup Coffee Makers",
+      "query": "Cuisinart Grind & Brew Coffee Maker",
+      "at": "2026-11-27T08:37:40.404Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Multi-Cup Coffee Makers"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "placement": "category",
+      "category": "Multi-Cup Coffee Makers",
+      "at": "2026-11-27T08:37:43.616Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Multi-Cup Coffee Makers"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1f96dc90c47cfed6f1",
+      "sku": "BB-9360906",
+      "placement": "pdp",
+      "category": "Multi-Cup Coffee Makers",
+      "at": "2026-11-27T08:37:46.459Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1a96dc90c47cfed6ec"
+        },
+        {
+          "status": 200,
+          "placement": "pdp",
+          "category": "Appliances",
+          "campaignId": "6b089c1a96dc90c47cfed6ec"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1a96dc90c47cfed6ec",
+      "headline": "[Demo 06] Category and product-page sealer",
+      "destination": "/shop/products/BB-2634315",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1a96dc90c47cfed6ec",
+      "sku": "BB-2634315",
+      "placement": "category",
+      "category": "Vacuum Sealers",
+      "at": "2026-11-27T08:37:47.481Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Vacuum Sealers"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1a96dc90c47cfed6ec",
+      "sku": "BB-2634315",
+      "placement": "pdp",
+      "category": "Vacuum Sealers",
+      "at": "2026-11-27T08:37:50.453Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1596dc90c47cfed6e7",
+      "sku": "BB-2888377",
+      "placement": "search",
+      "category": "In-Ceiling Speakers",
+      "query": "SpeakerCraft 6-1/2\" In-Ceiling Speakers (5-Pack)",
+      "at": "2026-11-27T08:37:53.415Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "In-Ceiling Speakers"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1596dc90c47cfed6e7",
+      "sku": "BB-2888377",
+      "placement": "pdp",
+      "category": "In-Ceiling Speakers",
+      "at": "2026-11-27T08:37:56.633Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Audio"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c1096dc90c47cfed6e2",
+      "sku": "BB-1653949",
+      "placement": "category",
+      "category": "All Monitors",
+      "at": "2026-11-27T08:37:59.599Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "All Monitors",
+          "campaignId": "6b089c1096dc90c47cfed6e2"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089c1096dc90c47cfed6e2",
+      "headline": "[Demo 04] Search and category monitor",
+      "destination": "/shop/products/BB-1653949",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089c0b96dc90c47cfed6dd",
+      "sku": "BB-6813362",
+      "placement": "pdp",
+      "category": "Camera Bags & Cases",
+      "at": "2026-11-27T08:38:00.645Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b0841f968a1d62582c6862d",
+      "sku": "BB-9960507",
+      "placement": "pdp",
+      "category": "Upright Vacuums",
+      "at": "2026-11-27T08:38:03.690Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b08a74efd941bec8b5b27e3",
+      "sku": "BB-9131042",
+      "placement": "search",
+      "category": "360 & Panoramic Cameras",
+      "query": "360fly Panoramic 360° HD Video Camera",
+      "at": "2026-11-27T08:38:06.646Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "360 & Panoramic Cameras"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Cameras & Camcorders"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dca96dc90c47cfed7fc",
+      "sku": "BB-1013848",
+      "placement": "search",
+      "category": "Single-Serve Blenders",
+      "query": "Magic Bullet Blender",
+      "at": "2026-11-27T08:38:09.838Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Single-Serve Blenders"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Appliances"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089db896dc90c47cfed7ed",
+      "sku": "BB-7251027",
+      "placement": "search",
+      "category": "Earbud & In-Ear Headphones",
+      "query": "Jabra Sport Coach Wireless Sports Earbuds",
+      "at": "2026-11-27T08:38:13.042Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Earbud & In-Ear Headphones"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        },
+        {
+          "status": 204,
+          "placement": "search",
+          "category": "Audio"
+        }
+      ],
+      "clicked": false,
+      "noAd": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089dae96dc90c47cfed7e7",
+      "sku": "BB-5597704",
+      "placement": "search",
+      "category": "USB Flash Drives",
+      "query": "SanDisk Cruzer Fit 32GB USB Flash Drive",
+      "at": "2026-11-27T08:38:16.267Z",
+      "ads": [
+        {
+          "status": 200,
+          "placement": "category",
+          "category": "USB Flash Drives",
+          "campaignId": "6b089dae96dc90c47cfed7e7"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089dae96dc90c47cfed7e7"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089dae96dc90c47cfed7e7",
+      "headline": "[Demo 33] USB flash drive essentials",
+      "destination": "/shop/products/BB-5597704",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    },
+    {
+      "shopper": 2,
+      "targetCampaign": "6b089da996dc90c47cfed7e2",
+      "sku": "BB-3076048",
+      "placement": "search",
+      "category": "Solid State Drives",
+      "query": "SanDisk SSD Plus 120GB Internal Serial ATA Solid State Drive",
+      "at": "2026-11-27T08:38:17.575Z",
+      "ads": [
+        {
+          "status": 204,
+          "placement": "category",
+          "category": "Solid State Drives"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da996dc90c47cfed7e2"
+        },
+        {
+          "status": 200,
+          "placement": "search",
+          "category": "Computers & Tablets",
+          "campaignId": "6b089da996dc90c47cfed7e2"
+        },
+        {
+          "status": 204,
+          "placement": "pdp",
+          "category": "Computers & Tablets"
+        }
+      ],
+      "clicked": true,
+      "servedCampaign": "6b089da996dc90c47cfed7e2",
+      "headline": "[Demo 32] Solid-state storage in search",
+      "destination": "/shop/products/BB-3076048",
+      "clickStatus": 202,
+      "destinationLoaded": true
+    }
+  ],
+  "clicks": [
+    {
+      "campaignId": "6b08a74efd941bec8b5b27e3",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:34:38.871Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089d9896dc90c47cfed7d2",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:34:40.552Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089dca96dc90c47cfed7fc",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:34:45.163Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089dc396dc90c47cfed7f7",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:34:49.120Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c4496dc90c47cfed710",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:34:53.156Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089dbe96dc90c47cfed7f2",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:34:54.050Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089db896dc90c47cfed7ed",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:34:56.005Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c8696dc90c47cfed741",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:34:57.723Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c1596dc90c47cfed6e7",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:34:58.954Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089dae96dc90c47cfed7e7",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:00.702Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089da996dc90c47cfed7e2",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:05.092Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089da296dc90c47cfed7dc",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:35:06.056Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c9296dc90c47cfed748",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:08.170Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089d9e96dc90c47cfed7d7",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:09.258Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c0b96dc90c47cfed6dd",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:16.391Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089d9296dc90c47cfed7cd",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:17.777Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089dbe96dc90c47cfed7f2",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:35:20.176Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089ca496dc90c47cfed759",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:21.645Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c9d96dc90c47cfed752",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:35:27.258Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c9896dc90c47cfed74d",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:35:28.970Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c6796dc90c47cfed727",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:33.852Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c3096dc90c47cfed6fc",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:43.793Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c6196dc90c47cfed722",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:45.052Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c5b96dc90c47cfed71d",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:46.569Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c5496dc90c47cfed717",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:35:48.002Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c1f96dc90c47cfed6f1",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:50.016Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c1a96dc90c47cfed6ec",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:35:53.881Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c3f96dc90c47cfed70b",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:35:55.235Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c3596dc90c47cfed701",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:36:00.804Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c3596dc90c47cfed701",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:36:01.793Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c3596dc90c47cfed701",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:36:02.917Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c1a96dc90c47cfed6ec",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:36:21.667Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c1096dc90c47cfed6e2",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:36:35.148Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089c0596dc90c47cfed6d8",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:36:42.047Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b089bf196dc90c47cfed6cd",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:36:43.331Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b08987f2c8ac3190b51afc0",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:36:44.315Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b088855ca0a32313caafdb9",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:36:45.624Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b0887cfca0a32313caafd90",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:36:48.099Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b08424868a1d62582c68637",
+      "userId": "sim-20261127083435-shopper-1",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:36:49.381Z",
+      "shopper": 1
+    },
+    {
+      "campaignId": "6b08a74efd941bec8b5b27e3",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:36:54.520Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089dca96dc90c47cfed7fc",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:36:58.589Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089dc396dc90c47cfed7f7",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:36:59.688Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089dc396dc90c47cfed7f7",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:00.686Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c4496dc90c47cfed710",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:01.779Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089db896dc90c47cfed7ed",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:02.805Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c1596dc90c47cfed6e7",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:03.933Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089dae96dc90c47cfed7e7",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:05.517Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089da296dc90c47cfed7dc",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:06.591Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089d9896dc90c47cfed7d2",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:37:08.093Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c0b96dc90c47cfed6dd",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:12.014Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089dbe96dc90c47cfed7f2",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:13.014Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089ca496dc90c47cfed759",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:13.957Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c9296dc90c47cfed748",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:15.024Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c9296dc90c47cfed748",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:16.100Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c8696dc90c47cfed741",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:37:17.454Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c6796dc90c47cfed727",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:21.174Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c3096dc90c47cfed6fc",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:22.273Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c1f96dc90c47cfed6f1",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:23.306Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c1f96dc90c47cfed6f1",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:27.172Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c3096dc90c47cfed6fc",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:37:31.384Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c1a96dc90c47cfed6ec",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "pdp",
+      "status": 202,
+      "at": "2026-11-27T08:37:47.252Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089c1096dc90c47cfed6e2",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "category",
+      "status": 202,
+      "at": "2026-11-27T08:38:00.345Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089dae96dc90c47cfed7e7",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:38:17.264Z",
+      "shopper": 2
+    },
+    {
+      "campaignId": "6b089da996dc90c47cfed7e2",
+      "userId": "sim-20261127083435-shopper-2",
+      "placement": "search",
+      "status": 202,
+      "at": "2026-11-27T08:38:18.589Z",
+      "shopper": 2
+    }
+  ],
+  "errors": [],
+  "missingProducts": [
+    {
+      "campaignId": "6a81756dc03975c73728fca9",
+      "sku": "ACME-PROT-001",
+      "name": "Whey Protein 1kg"
+    },
+    {
+      "campaignId": "6b082ab4aaf8b785db5273cb",
+      "sku": "SPORT-TEE-001",
+      "name": "Sports T-Shirt"
+    }
+  ],
+  "beforeStats": [
+    {
+      "_id": "6a8176aeab3b062a859a4fee",
+      "date": "2026-08-16",
+      "campaignId": "6a81756dc03975c73728fca9",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-08-16T08:37:02.176Z",
+      "impressions": 3,
+      "updatedAt": "2026-08-16T08:38:51.951Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09542d",
+      "date": "2026-11-26",
+      "campaignId": "6b082ab4aaf8b785db5273cb",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:17:19.776Z",
+      "impressions": 4,
+      "updatedAt": "2026-11-27T08:17:19.777Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095438",
+      "date": "2026-11-26",
+      "campaignId": "6b0841f968a1d62582c6862d",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.777Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.777Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095434",
+      "date": "2026-11-26",
+      "campaignId": "6b08424868a1d62582c68637",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.777Z",
+      "impressions": 7,
+      "updatedAt": "2026-11-27T08:17:19.801Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095441",
+      "date": "2026-11-26",
+      "campaignId": "6b0887cfca0a32313caafd90",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.792Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.799Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09543c",
+      "date": "2026-11-26",
+      "campaignId": "6b088855ca0a32313caafdb9",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:17:19.792Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.792Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09544b",
+      "campaignId": "6b089c1596dc90c47cfed6e7",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.803Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:17:19.807Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095459",
+      "campaignId": "6b089c2b96dc90c47cfed6f7",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.807Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.807Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095450",
+      "campaignId": "6b089c4496dc90c47cfed710",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.806Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.806Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095452",
+      "campaignId": "6b089c6196dc90c47cfed722",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.806Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:17:19.809Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095448",
+      "date": "2026-11-26",
+      "campaignId": "6b089c8696dc90c47cfed741",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:17:19.801Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.806Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09544e",
+      "campaignId": "6b089c9d96dc90c47cfed752",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.805Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.805Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09545f",
+      "campaignId": "6b089ca496dc90c47cfed759",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:17:19.811Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.811Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095465",
+      "date": "2026-11-26",
+      "campaignId": "6b08a74efd941bec8b5b27e3",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.811Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.811Z"
+    }
+  ],
+  "afterStats": [
+    {
+      "_id": "6a8176aeab3b062a859a4fee",
+      "date": "2026-08-16",
+      "campaignId": "6a81756dc03975c73728fca9",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-08-16T08:37:02.176Z",
+      "impressions": 3,
+      "updatedAt": "2026-08-16T08:38:51.951Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09542d",
+      "date": "2026-11-26",
+      "campaignId": "6b082ab4aaf8b785db5273cb",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:17:19.776Z",
+      "impressions": 4,
+      "updatedAt": "2026-11-27T08:17:19.777Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095438",
+      "date": "2026-11-26",
+      "campaignId": "6b0841f968a1d62582c6862d",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.777Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.777Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095434",
+      "date": "2026-11-26",
+      "campaignId": "6b08424868a1d62582c68637",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.777Z",
+      "impressions": 7,
+      "updatedAt": "2026-11-27T08:17:19.801Z"
+    },
+    {
+      "_id": "6b094120d84d9b905d095ac8",
+      "date": "2026-11-27",
+      "campaignId": "6b08424868a1d62582c68637",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:36:49.059Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:36:49.379Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095441",
+      "date": "2026-11-26",
+      "campaignId": "6b0887cfca0a32313caafd90",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.792Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.799Z"
+    },
+    {
+      "_id": "6b09411fd84d9b905d095abc",
+      "date": "2026-11-27",
+      "campaignId": "6b0887cfca0a32313caafd90",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:36:47.388Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:36:48.101Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09543c",
+      "date": "2026-11-26",
+      "campaignId": "6b088855ca0a32313caafdb9",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:17:19.792Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.792Z"
+    },
+    {
+      "_id": "6b09411dd84d9b905d095aae",
+      "date": "2026-11-27",
+      "campaignId": "6b088855ca0a32313caafdb9",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:36:45.348Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:36:45.625Z"
+    },
+    {
+      "_id": "6b09411bd84d9b905d095aa2",
+      "campaignId": "6b08987f2c8ac3190b51afc0",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:36:44.084Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:36:44.315Z"
+    },
+    {
+      "_id": "6b09411ad84d9b905d095a97",
+      "campaignId": "6b089bf196dc90c47cfed6cd",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:36:43.072Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:36:43.331Z"
+    },
+    {
+      "_id": "6b0940e0d84d9b905d09594a",
+      "campaignId": "6b089c0596dc90c47cfed6d8",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:44.458Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:36:41.999Z"
+    },
+    {
+      "_id": "6b0940c4d84d9b905d0958a9",
+      "campaignId": "6b089c0b96dc90c47cfed6dd",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:35:16.086Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:12.056Z"
+    },
+    {
+      "_id": "6b094112d84d9b905d095a66",
+      "campaignId": "6b089c1096dc90c47cfed6e2",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:36:34.417Z",
+      "impressions": 4,
+      "updatedAt": "2026-11-27T08:38:00.344Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09544b",
+      "campaignId": "6b089c1596dc90c47cfed6e7",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.803Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:17:19.807Z"
+    },
+    {
+      "_id": "6b0940b0d84d9b905d09580c",
+      "campaignId": "6b089c1596dc90c47cfed6e7",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:56.735Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:13.106Z"
+    },
+    {
+      "_id": "6b0940e9d84d9b905d0959a3",
+      "campaignId": "6b089c1a96dc90c47cfed6ec",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:35:53.565Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:47.315Z"
+    },
+    {
+      "_id": "6b0940e5d84d9b905d095975",
+      "campaignId": "6b089c1f96dc90c47cfed6f1",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:35:49.017Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:27.121Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095459",
+      "campaignId": "6b089c2b96dc90c47cfed6f7",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.807Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.807Z"
+    },
+    {
+      "_id": "6b0940e3d84d9b905d095968",
+      "campaignId": "6b089c2b96dc90c47cfed6f7",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:35:47.092Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:37:31.449Z"
+    },
+    {
+      "_id": "6b0940dfd84d9b905d09593d",
+      "campaignId": "6b089c3096dc90c47cfed6fc",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:35:43.478Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:31.336Z"
+    },
+    {
+      "_id": "6b0940efd84d9b905d0959c2",
+      "campaignId": "6b089c3596dc90c47cfed701",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:35:59.684Z",
+      "impressions": 8,
+      "updatedAt": "2026-11-27T08:36:02.981Z"
+    },
+    {
+      "_id": "6b0940ecd84d9b905d0959bd",
+      "campaignId": "6b089c3a96dc90c47cfed706",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:35:56.764Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:37:28.088Z"
+    },
+    {
+      "_id": "6b0940ead84d9b905d0959af",
+      "campaignId": "6b089c3f96dc90c47cfed70b",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:54.854Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:35:55.235Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095450",
+      "campaignId": "6b089c4496dc90c47cfed710",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.806Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.806Z"
+    },
+    {
+      "_id": "6b0940acd84d9b905d0957e8",
+      "campaignId": "6b089c4496dc90c47cfed710",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:52.800Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:01.821Z"
+    },
+    {
+      "_id": "6b0940e3d84d9b905d09596b",
+      "campaignId": "6b089c5496dc90c47cfed717",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:47.676Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:35:48.011Z"
+    },
+    {
+      "_id": "6b0940e2d84d9b905d09595c",
+      "campaignId": "6b089c5b96dc90c47cfed71d",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:46.189Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:35:46.570Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095452",
+      "campaignId": "6b089c6196dc90c47cfed722",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.806Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:17:19.809Z"
+    },
+    {
+      "_id": "6b0940e0d84d9b905d09594d",
+      "campaignId": "6b089c6196dc90c47cfed722",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:44.763Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:35:45.056Z"
+    },
+    {
+      "_id": "6b0940d0d84d9b905d0958f1",
+      "campaignId": "6b089c6796dc90c47cfed727",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:35:28.034Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:21.271Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095448",
+      "date": "2026-11-26",
+      "campaignId": "6b089c8696dc90c47cfed741",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:17:19.801Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.806Z"
+    },
+    {
+      "_id": "6b0940b1d84d9b905d095810",
+      "campaignId": "6b089c8696dc90c47cfed741",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:57.318Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:17.407Z"
+    },
+    {
+      "_id": "6b0940bbd84d9b905d095861",
+      "campaignId": "6b089c9296dc90c47cfed748",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:35:07.076Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:16.053Z"
+    },
+    {
+      "_id": "6b0940d0d84d9b905d0958f6",
+      "campaignId": "6b089c9896dc90c47cfed74d",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:28.654Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:35:28.970Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09544e",
+      "campaignId": "6b089c9d96dc90c47cfed752",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.805Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:17:19.805Z"
+    },
+    {
+      "_id": "6b0940ced84d9b905d0958e8",
+      "campaignId": "6b089c9d96dc90c47cfed752",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:26.944Z",
+      "impressions": 1,
+      "updatedAt": "2026-11-27T08:35:27.255Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d09545f",
+      "campaignId": "6b089ca496dc90c47cfed759",
+      "date": "2026-11-26",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:17:19.811Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.811Z"
+    },
+    {
+      "_id": "6b0940c8d84d9b905d0958d3",
+      "campaignId": "6b089ca496dc90c47cfed759",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:35:20.873Z",
+      "impressions": 4,
+      "updatedAt": "2026-11-27T08:37:13.958Z"
+    },
+    {
+      "_id": "6b0940c5d84d9b905d0958b9",
+      "campaignId": "6b089d9296dc90c47cfed7cd",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:17.366Z",
+      "impressions": 2,
+      "updatedAt": "2026-11-27T08:35:17.777Z"
+    },
+    {
+      "_id": "6b0940a0d84d9b905d095798",
+      "campaignId": "6b089d9896dc90c47cfed7d2",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:40.195Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:08.048Z"
+    },
+    {
+      "_id": "6b0940bcd84d9b905d095889",
+      "campaignId": "6b089d9e96dc90c47cfed7d7",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 1,
+      "createdAt": "2026-11-27T08:35:08.940Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:36:50.190Z"
+    },
+    {
+      "_id": "6b0940b4d84d9b905d095841",
+      "campaignId": "6b089da296dc90c47cfed7dc",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:35:00.911Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:06.647Z"
+    },
+    {
+      "_id": "6b0940b8d84d9b905d09584a",
+      "campaignId": "6b089da996dc90c47cfed7e2",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:35:04.735Z",
+      "impressions": 4,
+      "updatedAt": "2026-11-27T08:38:18.583Z"
+    },
+    {
+      "_id": "6b0940b3d84d9b905d095833",
+      "campaignId": "6b089dae96dc90c47cfed7e7",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:34:59.610Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:38:17.264Z"
+    },
+    {
+      "_id": "6b0940aed84d9b905d0957fd",
+      "campaignId": "6b089db896dc90c47cfed7ed",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:54.839Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:03.449Z"
+    },
+    {
+      "_id": "6b0940add84d9b905d0957f3",
+      "campaignId": "6b089dbe96dc90c47cfed7f2",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:34:53.790Z",
+      "impressions": 4,
+      "updatedAt": "2026-11-27T08:37:13.009Z"
+    },
+    {
+      "_id": "6b0940a5d84d9b905d0957b7",
+      "campaignId": "6b089dc396dc90c47cfed7f7",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 3,
+      "createdAt": "2026-11-27T08:34:45.461Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:37:00.642Z"
+    },
+    {
+      "_id": "6b0940a4d84d9b905d0957aa",
+      "campaignId": "6b089dca96dc90c47cfed7fc",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:44.445Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:36:59.306Z"
+    },
+    {
+      "_id": "6b093c8fd84d9b905d095465",
+      "date": "2026-11-26",
+      "campaignId": "6b08a74efd941bec8b5b27e3",
+      "__v": 0,
+      "clicks": 0,
+      "createdAt": "2026-11-27T08:17:19.811Z",
+      "impressions": 3,
+      "updatedAt": "2026-11-27T08:17:19.811Z"
+    },
+    {
+      "_id": "6b09409ed84d9b905d09577e",
+      "campaignId": "6b08a74efd941bec8b5b27e3",
+      "date": "2026-11-27",
+      "__v": 0,
+      "clicks": 2,
+      "createdAt": "2026-11-27T08:34:38.407Z",
+      "impressions": 6,
+      "updatedAt": "2026-11-27T08:36:54.560Z"
+    }
+  ],
+  "finishedAt": "2026-11-27T08:38:19.908Z",
+  "summary": {
+    "journeys": 109,
+    "successfulClicks": 64,
+    "campaignsClicked": 35,
+    "byPlacement": {
+      "search": 18,
+      "category": 22,
+      "pdp": 24
+    },
+    "noAdJourneys": 45,
+    "errors": 0,
+    "impressionIncrease": 145,
+    "persistedClickIncrease": 64
+  },
+  "uncoveredCampaigns": [
+    {
+      "id": "6b089c3a96dc90c47cfed706",
+      "sku": "BB-9108654",
+      "name": "HP - P2035 Laserjet Printer - Gray",
+      "placements": [
+        "search"
+      ]
+    },
+    {
+      "id": "6b089c2b96dc90c47cfed6f7",
+      "sku": "BB-5975092",
+      "name": "Das Keyboard - Model S Professional Keyboard for Mac - Black",
+      "placements": [
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6a81756dc03975c73728fca9",
+      "sku": "ACME-PROT-001",
+      "name": "Whey Protein 1kg",
+      "placements": [
+        "search",
+        "category",
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b0841f968a1d62582c6862d",
+      "sku": "BB-9960507",
+      "name": "Hoover - WindTunnel T-Series HEPA Bagged Upright Vacuum - Seaside Blue",
+      "placements": [
+        "pdp"
+      ]
+    },
+    {
+      "id": "6b082ab4aaf8b785db5273cb",
+      "sku": "SPORT-TEE-001",
+      "name": "Sports T-Shirt",
+      "placements": [
+        "search"
+      ]
+    }
+  ],
+  "frequencyVerification": {
+    "counters": 59,
+    "maxObserved": 8,
+    "allWithinConfiguredCampaignLimit": true,
+    "violations": [],
+    "limitsObserved": [
+      1,
+      3,
+      5,
+      50
+    ]
+  },
+  "notes": [
+    "Synthetic traffic from two explicit simulated shoppers, desktop and mobile.",
+    "No campaign status, targeting, budget or frequency cap was changed.",
+    "No purchases or external retailer links were clicked.",
+    "Click totals were verified against before/after campaign aggregates. Other concurrent traffic could affect aggregate differences."
+  ]
+}
